@@ -1,0 +1,51 @@
+{
+  "project": "WASP-127 b: An Extreme Super-Puff Giant",
+  "repository": "https://github.com/Biswajit1999/wasp-127b-exoplanet-report",
+  "files": [
+    {
+      "label": "Data source notes",
+      "path": "data/SOURCE.md",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "System parameters",
+      "path": "data/system_parameters.csv",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Tess2019058134432 s0009 0000000169226822 0139 s lc",
+      "path": "data/tess2019058134432-s0009-0000000169226822-0139-s_lc.fits",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Summary statistics",
+      "path": "figures/summary_statistics.csv",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Multisector statistics",
+      "path": "figures/multisector_statistics.csv",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Wasp127b depth consistency",
+      "path": "figures/wasp127b_depth_consistency.png",
+      "role": "Figures"
+    },
+    {
+      "label": "Wasp127b multisector transits",
+      "path": "figures/wasp127b_multisector_transits.png",
+      "role": "Figures"
+    },
+    {
+      "label": "Wasp127b noise diagnostics",
+      "path": "figures/wasp127b_noise_diagnostics.png",
+      "role": "Figures"
+    },
+    {
+      "label": "Wasp127b tess transit",
+      "path": "figures/wasp127b_tess_transit.png",
+      "role": "Figures"
+    }
+  ]
+}

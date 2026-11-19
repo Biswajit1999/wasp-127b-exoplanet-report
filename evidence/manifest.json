@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "project": "WASP-127 b: An Extreme Super-Puff Giant",
+  "repository": "https://github.com/Biswajit1999/wasp-127b-exoplanet-report",
+  "files": [
+    {
+      "label": "Data source notes",
+      "path": "data/SOURCE.md",
+      "role": "Data and provenance",
+      "bytes": 2163,
+      "sha256": "37778b80b751cfcbfb806a881e4c49822159cc3fe594e4ce7bd3e3ed34a311fd",
+      "hash_basis": "LF-normalised text",
+      "format": "MD"
+    },
+    {
+      "label": "System parameters",
+      "path": "data/system_parameters.csv",
+      "role": "Data and provenance",
+      "bytes": 497,
+      "sha256": "e21f6ec88fedd5e21db59767ffc1e49c23dca0cc728761afb722e2ee534b1a3e",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 1,
+      "columns": 21,
+      "headers": [
+        "pl_name",
+        "hostname",
+        "ra",
+        "dec",
+        "pl_orbper",
+        "pl_tranmid",
+        "pl_trandur"
+      ],
+      "preview": [
+        [
+          "WASP-127 b",
+          "WASP-127",
+          "160.5587646",
+          "-3.8349989",
+          "4.17806203",
+          "2456776.62124",
+          "4.35288"
+        ]
+      ]
+    },
+    {
+      "label": "Tess2019058134432 s0009 0000000169226822 0139 s lc",
+      "path": "data/tess2019058134432-s0009-0000000169226822-0139-s_lc.fits",
+      "role": "Data and provenance",
+      "bytes": 1848960,
+      "sha256": "1a56a9252f2e3a9c22a6903c1d9ffc53d20944cdd53039cd113610f52b313f0f",
+      "hash_basis": "exact bytes",
+      "format": "FITS"
+    },
+    {
+      "label": "Summary statistics",
+      "path": "figures/summary_statistics.csv",
+      "role": "Tables and numerical results",
+      "bytes": 1171,
+      "sha256": "696ecb2ddab0f462637148a4f1eb9e06fefef4e020f12d9256c9a4096f61f0ff",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 36,
+      "columns": 3,
+      "headers": [
+        "quantity",
+        "value",
+        "unit"
+      ],
+      "preview": [
+        [
+          "sector",
+          "9",
+          "TESS sector"
+        ],
+        [
+          "period_days",
+          "4.17806203",
+          "days; NASA Exoplanet Archive"
+        ],
+        [
+          "published_duration_hours",
+          "4.35288",
+          "hours; NASA Exoplanet Archive"
+        ],
+        [
+          "a_over_rstar",
+          "7.80761350338",
+          "fixed from saved a and stellar radius"
+        ]
+      ]
+    },
+    {
+      "label": "Multisector statistics",
+      "path": "figures/multisector_statistics.csv",
+      "role": "Tables and numerical results",
+      "bytes": 347,
+      "sha256": "2ce134172cba898ca7d40ff7589874980e5fdb1a90c30e65ec63c8573ec88473",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 1,
+      "columns": 13,
+      "headers": [
+        "sector",
+        "filename",
+        "transit_events",
+        "n_points",
+        "transit_supported",
+        "delta_bic",
+        "timing_shift_hours"
+      ],
+      "preview": [
+        [
+          "9",
+          "tess2019058134432-s0009-0000000169226822-0139-s_lc.fits",
+          "5",
+          "3209",
+          "True",
+          "60210.1301",
+          "0.01622539687"
+        ]
+      ]
+    },
+    {
+      "label": "Wasp127b depth consistency",
+      "path": "figures/wasp127b_depth_consistency.png",
+      "role": "Figures",
+      "bytes": 54278,
+      "sha256": "2608ac184825f4e26968b16aed6265a6cdc0cde7f771a06f0fe2bcabacee84ad",
+      "hash_basis": "exact bytes",
+      "format": "PNG"
+    },
+    {
+      "label": "Wasp127b multisector transits",
+      "path": "figures/wasp127b_multisector_transits.png",
+      "role": "Figures",
+      "bytes": 63227,
+      "sha256": "e2786b86f94f169bcb7ead44bc70964541fc5f80aed2a55f4dce6ddf0aceaf56",
+      "hash_basis": "exact bytes",
+      "format": "PNG"
+    },
+    {
+      "label": "Wasp127b noise diagnostics",
+      "path": "figures/wasp127b_noise_diagnostics.png",
+      "role": "Figures",
+      "bytes": 79824,
+      "sha256": "0da1e9eccde1f3a533e80e6cdbbe180c78cba8ecc9a94ddf8bbbe555eb402340",
+      "hash_basis": "exact bytes",
+      "format": "PNG"
+    },
+    {
+      "label": "Wasp127b tess transit",
+      "path": "figures/wasp127b_tess_transit.png",
+      "role": "Figures",
+      "bytes": 309728,
+      "sha256": "29312251f0468ec9f9b05ca9f3c8d0580b8d8b220988986bf3965c13c3f03fde",
+      "hash_basis": "exact bytes",
+      "format": "PNG"
+    }
+  ]
+}
